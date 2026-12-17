@@ -1,4 +1,4 @@
-	<title>{{ .Title }}</title>
+	{{ if .IsHome }}<title>{{ .Site.Title }} – {{ .Site.Params.description }}</title>{{ else }}<title>{{ .Title }} | {{ .Site.Title }}</title>{{ end }}
 	<link rel="shortcut icon" href="{{ .Site.BaseURL }}{{ .Site.Params.favicon }}">
 
 	<!-- Bootstrap -->
